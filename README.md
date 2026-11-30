@@ -3,11 +3,12 @@
 **Finance student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)
+<img width="200" alt="Bliss" src="https://github.com/user-attachments/assets/e334ee1e-c06c-46e7-a9e7-56c825733f21" />
+
 
 ## About me
 
-<!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
+<!-- Mission 1: replace theline below with 2 or 3 sentences about you. -->
 (Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
 
 ## My skills
