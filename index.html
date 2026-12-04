@@ -1,0 +1,577 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Garret Cocuzza - Finance student at the University of Delaware with experience in financial analysis, Excel, and data-driven decision making.">
+    <title>Garret Cocuzza | Professional Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f5f7fa;
+            color: #263445;
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        /* Navigation */
+
+        nav {
+            background: #14283f;
+            color: white;
+            padding: 18px 0;
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            font-size: 14px;
+            color: #d5dfeb;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: white;
+        }
+
+        /* Header */
+
+        header {
+            background: linear-gradient(135deg, #14283f, #294c6b);
+            color: white;
+            padding: 90px 0;
+        }
+
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-text .intro {
+            color: #a9c5df;
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 58px);
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+        .hero h2 {
+            font-size: 21px;
+            font-weight: 400;
+            color: #d5e2ee;
+            margin-bottom: 25px;
+        }
+
+        .hero-image {
+            width: 260px;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid rgba(255,255,255,0.2);
+            flex-shrink: 0;
+        }
+
+        .hero-button {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #dce8f2;
+            color: #14283f;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .hero-button:hover {
+            background: white;
+            transform: translateY(-2px);
+        }
+
+        /* General Sections */
+
+        section {
+            padding: 75px 0;
+        }
+
+        section:nth-of-type(even) {
+            background: white;
+        }
+
+        .section-title {
+            font-size: 30px;
+            color: #14283f;
+            margin-bottom: 12px;
+        }
+
+        .section-line {
+            width: 55px;
+            height: 4px;
+            background: #6689aa;
+            margin-bottom: 30px;
+            border-radius: 5px;
+        }
+
+        .about-text {
+            max-width: 850px;
+            font-size: 17px;
+            color: #526171;
+        }
+
+        /* Experience */
+
+        .experience-card {
+            background: white;
+            padding: 28px;
+            margin-bottom: 22px;
+            border-radius: 8px;
+            border-left: 4px solid #6689aa;
+            box-shadow: 0 3px 15px rgba(20,40,63,0.05);
+        }
+
+        .experience-card h3 {
+            color: #14283f;
+            font-size: 21px;
+            margin-bottom: 5px;
+        }
+
+        .experience-card .position {
+            color: #6689aa;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .experience-card .date {
+            color: #8995a2;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .experience-card ul {
+            padding-left: 20px;
+            color: #526171;
+        }
+
+        .experience-card li {
+            margin-bottom: 8px;
+        }
+
+        /* Education */
+
+        .education-card {
+            background: #f5f7fa;
+            padding: 28px;
+            border-radius: 8px;
+            border-left: 4px solid #6689aa;
+        }
+
+        .education-card h3 {
+            font-size: 22px;
+            color: #14283f;
+        }
+
+        .education-card .school {
+            color: #6689aa;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+
+        .education-card p {
+            color: #526171;
+            margin-top: 5px;
+        }
+
+        /* Skills */
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill-tag {
+            background: #e5edf5;
+            color: #294c6b;
+            padding: 10px 18px;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 600;
+            border: 1px solid #d3dfeb;
+        }
+
+        /* Projects */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            border: 1px solid #e1e7ed;
+            border-radius: 8px;
+            padding: 30px;
+            transition: 0.25s;
+            box-shadow: 0 3px 15px rgba(20,40,63,0.04);
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(20,40,63,0.1);
+            border-color: #6689aa;
+        }
+
+        .project-card h3 {
+            color: #14283f;
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: #6689aa;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* Contact */
+
+        .contact-content {
+            text-align: center;
+        }
+
+        .contact-content p {
+            color: #526171;
+            margin-bottom: 25px;
+        }
+
+        .linkedin-button {
+            display: inline-block;
+            background: #294c6b;
+            color: white;
+            padding: 13px 28px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .linkedin-button:hover {
+            background: #14283f;
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+
+        footer {
+            background: #14283f;
+            color: #b8c7d6;
+            text-align: center;
+            padding: 22px;
+            font-size: 13px;
+        }
+
+        /* Mobile Responsive */
+
+        @media (max-width: 700px) {
+            .nav-content {
+                justify-content: center;
+            }
+
+            .nav-links {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+                gap: 30px;
+            }
+
+            .hero-image {
+                width: 200px;
+                height: 200px;
+            }
+
+            header {
+                padding: 60px 0;
+            }
+
+            section {
+                padding: 55px 0;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">GC.</div>
+
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <div class="container hero">
+
+            <div class="hero-text">
+                <p class="intro">Professional Portfolio</p>
+
+                <h1>Garret Cocuzza</h1>
+
+                <h2>Finance Student | Financial Technologies Minor | Financial & Data Analysis</h2>
+
+                <a href="#projects" class="hero-button">View My Projects</a>
+            </div>
+
+            <img
+                src="https://github.com/user-attachments/assets/e334ee1e-c06c-46e7-a9e7-56c825733f21"
+                alt="Garret Cocuzza"
+                class="hero-image"
+            >
+
+        </div>
+    </header>
+
+    <!-- About Me -->
+    <section id="about">
+        <div class="container">
+
+            <h2 class="section-title">About Me</h2>
+            <div class="section-line"></div>
+
+            <p class="about-text">
+                I am a Finance student at the University of Delaware's Alfred
+                Lerner College of Business and Economics, pursuing a minor in
+                Financial Technologies. My experience includes financial
+                analysis, investment research, and working with financial
+                datasets using tools such as Excel and the Bloomberg Terminal.
+                I am interested in applying analytical skills and technology
+                to evaluate data, identify trends, and support informed
+                business decisions.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+        <div class="container">
+
+            <h2 class="section-title">Experience</h2>
+            <div class="section-line"></div>
+
+            <div class="experience-card">
+                <h3>North Shores Beach and Community Services</h3>
+                <p class="position">Beach Crew Supervisor (Seasonal)</p>
+                <p class="date">May 2021 – Present | Rehoboth Beach, Delaware</p>
+
+                <ul>
+                    <li>Organize and coordinate more than 200 daily umbrella and chair setup orders.</li>
+                    <li>Direct a team of 15+ employees by delegating responsibilities, maintaining efficient operations, and establishing clear communication.</li>
+                    <li>Operate and maintain specialized beach vehicles while ensuring compliance with safety and operating standards.</li>
+                    <li>Perform preventative maintenance, reducing annual repair costs by at least $500.</li>
+                </ul>
+            </div>
+
+            <div class="experience-card">
+                <h3>Diamond State Financial Group</h3>
+                <p class="position">Financial Advisor Externship</p>
+                <p class="date">June 2026</p>
+
+                <ul>
+                    <li>Shadowed financial advisors and observed client-focused financial planning and wealth management processes.</li>
+                    <li>Completed an investment management case study involving portfolio analysis, client information, and investment recommendations.</li>
+                    <li>Participated in advisor training, informational interviews, and firm meetings.</li>
+                    <li>Developed analytical, communication, and professional networking skills through direct interaction with financial professionals.</li>
+                </ul>
+            </div>
+
+            <div class="experience-card">
+                <h3>Tau Kappa Epsilon Fraternity</h3>
+                <p class="position">Member | Campus & Volunteer Involvement</p>
+                <p class="date">November 2023 – Present | Newark, Delaware</p>
+
+                <ul>
+                    <li>Participate in fundraising activities through peer-to-peer campaigns and donation drives supporting St. Jude's cancer research.</li>
+                    <li>Collaborate with members on campus recruitment and outreach efforts throughout the year.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <div class="container">
+
+            <h2 class="section-title">Education</h2>
+            <div class="section-line"></div>
+
+            <div class="education-card">
+                <h3>University of Delaware</h3>
+                <p class="school">Alfred Lerner College of Business and Economics</p>
+
+                <p><strong>Degree:</strong> Bachelor of Science in Finance</p>
+                <p><strong>Minor:</strong> Financial Technologies</p>
+                <p><strong>Expected Graduation:</strong> May 2027</p>
+                <p><strong>GPA:</strong> 3.56</p>
+                <p><strong>Academic Recognition:</strong> Dean's List, Fall 2023, Spring 2024, Fall 2024, Spring 2025, Fall 2025, and Spring 2026.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <div class="container">
+
+            <h2 class="section-title">Skills</h2>
+            <div class="section-line"></div>
+
+            <div class="skills-container">
+                <span class="skill-tag">Microsoft Excel</span>
+                <span class="skill-tag">VLOOKUP</span>
+                <span class="skill-tag">IF Statements</span>
+                <span class="skill-tag">Pivot Tables</span>
+                <span class="skill-tag">Bloomberg Terminal</span>
+                <span class="skill-tag">Financial Analysis</span>
+                <span class="skill-tag">Portfolio Analysis</span>
+                <span class="skill-tag">Microsoft Office</span>
+                <span class="skill-tag">Microsoft Access</span>
+                <span class="skill-tag">Data Organization</span>
+                <span class="skill-tag">Investment Research</span>
+                <span class="skill-tag">Market Analysis</span>
+                <span class="skill-tag">Cryptocurrency Analysis</span>
+                <span class="skill-tag">Blockchain Fundamentals</span>
+                <span class="skill-tag">Communication</span>
+                <span class="skill-tag">Team Leadership</span>
+                <span class="skill-tag">Securities Industry Essentials (SIE)</span>
+                <span class="skill-tag">Bloomberg Market Concepts</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- My Projects -->
+    <section id="projects">
+        <div class="container">
+
+            <h2 class="section-title">My Projects</h2>
+            <div class="section-line"></div>
+
+            <div class="projects-grid">
+
+                <a href="projects/project-1.html" class="project-card">
+                    <h3>My First Project</h3>
+                    <p>View Project →</p>
+                </a>
+
+                <a href="projects/project-2.html" class="project-card">
+                    <h3>My Second Project</h3>
+                    <p>View Project →</p>
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container contact-content">
+
+            <h2 class="section-title">Contact</h2>
+            <div class="section-line" style="margin-left: auto; margin-right: auto;"></div>
+
+            <p>Connect with me professionally on LinkedIn.</p>
+
+            <a
+                href="https://www.linkedin.com/in/garret-cocuzza"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="linkedin-button"
+            >
+                Connect on LinkedIn →
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Garret Cocuzza | Professional Portfolio</p>
+    </footer>
+
+</body>
+</html>
